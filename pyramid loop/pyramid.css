@@ -1,0 +1,50 @@
+
+  body {
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+    background: linear-gradient(to right, #f0f8ff, #e6e6fa);
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    height: 100vh;
+    margin: 0;
+  }
+
+  h2 {
+    color: #4b0082;
+    margin-bottom: 10px;
+  }
+
+  input, button {
+    padding: 10px 15px;
+    margin: 5px;
+    border: 2px solid #4b0082;
+    border-radius: 8px;
+    font-size: 16px;
+    outline: none;
+  }
+
+  input {
+    width: 200px;
+  }
+
+  button {
+    background-color: #4b0082;
+    color: white;
+    cursor: pointer;
+    transition: background-color 0.3s ease;
+  }
+
+  button:hover {
+    background-color: #6a0dad;
+  }
+
+  #pyramidOutput {
+    font-family: monospace;
+    font-size: 18px;
+    color: #333;
+    margin-top: 20px;
+    background-color: #fdfdfd;
+    padding: 15px;
+    border-radius: 10px;
+    box-shadow: 0 4px 8px rgba(0,0,0,0.1);
+  }
